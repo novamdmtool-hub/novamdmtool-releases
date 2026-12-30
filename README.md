@@ -30,7 +30,7 @@ Quand une nouvelle version est publiée ici, NOVA MDM TOOL peut la proposer auto
 Dans PowerShell, depuis le dossier du Setup :
 
 ```powershell
-Get-FileHash .\NOVAMDMTOOL_Setup_v1.0.0.exe -Algorithm SHA256
+Get-FileHash .\NOVAMDMTOOL_Setup_v1.0.1.exe -Algorithm SHA256
 ```
 
 L’empreinte doit correspondre exactement à celle publiée dans les notes de la release.
